@@ -1,6 +1,6 @@
 # Student Management System (Java + Servlet + JSP + HTML + JDBC + PostgreSQL)
 
-A beginner-friendly, interview-ready **MVC web application** built with pure Java web technologies—no Spring Boot or ORM frameworks—so you can clearly see and explain how HTTP requests, Servlets, JSP, JDBC, and PostgreSQL work together.
+A beginner-friendly,  **MVC web application** built with pure Java web technologies—no Spring Boot or ORM frameworks—so you can clearly see and explain how HTTP requests, Servlets, JSP, JDBC, and PostgreSQL work together.
 
 ---
 
